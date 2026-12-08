@@ -63,7 +63,7 @@ All food illustrations were drawn by me:
 10. Green beans (`images/green-beans.png`)
 11. Bell peppers (`images/bell-peppers.png`)
 
-The plate and the wood-grain lines are drawn in code. ✏️ Confirm or add credits for the background texture (`images/background.png`) and the options and download icons.
+The plate and the wood-grain lines are drawn in code.
 
 ## Other credits
 
@@ -72,4 +72,4 @@ The plate and the wood-grain lines are drawn in code. ✏️ Confirm or add cred
 
 ## AI usage
 
-✏️ If you used AI for any assets or code help, describe it here with an example prompt. If not, delete this section.
+Claude code was used as a partner and an instructor for this project. All code was retyped into the p5js web editor to ensure that every line was reviewed.
