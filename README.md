@@ -4,7 +4,7 @@ A random meal generator built in p5.js. Press a button and chance plates up a pr
 
 ![Three generated plates: salmon with rice and broccoli, chicken with ramen and carrots, and eggs with fried potatoes and green beans](screenshots/preview.png)
 
-**▶ [Try it in your browser](https://magisilitilia.github.io/chance-operations/)** · **[View the sketch in the p5.js editor](https://editor.p5js.org/alissa.barendse/sketches)** ✏️
+**▶ [Try it in your browser](https://magisilitilia.github.io/chance-operations/)** · **[View the sketch in the p5.js editor](https://editor.p5js.org/alissa.barendse/sketches/uDPm57Q17)**
 
 *Creative Project 2: Chance Operations · UCF Digital Media MA · Fall 2026*
 
